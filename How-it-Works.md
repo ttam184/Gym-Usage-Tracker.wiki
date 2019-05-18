@@ -10,7 +10,7 @@ The above image shows a linked system of an Arduino hooked up with an Ethernet S
 
 ![](https://i.imgur.com/lkFnIBf.jpg)
 
-This image shows two different Arduinos that are hooked up separately, despite sharing a bread board. Each of the Arduinos are connected a transceiver chip and a sensor. These Arduinos use their transceiver chips to output signals based on the different inputs that they receive from their sensors.
+This image shows two different Arduinos that are hooked up separately, despite sharing a bread board. Each of the Arduinos are connected a transceiver chip and a sensor. These Arduinos use their transceiver chips to send signals to the Receiver Arduino, based on the different inputs that they have received from their sensors.
 
 ## Webpage:
 
