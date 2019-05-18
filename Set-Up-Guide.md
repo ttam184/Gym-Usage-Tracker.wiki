@@ -36,3 +36,18 @@ Note: These tutorials are for how you set up the non-coding portion of the proje
 
 ## Connecting the Receiver Arduino and Transmitter Arduino:
 Due to the overlapping digital input and output pins on the Arduino Ethernet Shield and the RF24 Transceiver Chips, they can’t be hooked up to the same Arduino. However, any of the open digital pins can be used to send a high or low signal between the Arduinos. For this project, there are six different signals that need to be sent from the Receiver Arduino and the Server Arduino. These signals are the currently in use signal and currently not in use signal for each of the three pieces of gym equipment. So, they can be sent over with only 3 connecting wires sending high and low signals. Each wire represents a piece of gym equipment, with a low signal being in use and a high signal being not in use. This is a satisfactory method of communication when there are only 3 pieces of gym equipment, but for an actual gym, its likely that they'll easily have over 10 pieces of equipment. In that example, 10 pieces of gym equipment would be around 20 different signals. So, with five wires used as a five bit decoder, you could transmit up to 32 different signals. Then, whenever there was a need for more signals, you could just add another wire to double the amount of possible signals again.
+
+## Sensor Set Up:
+### Touch Sensor
+
+![](https://i2.wp.com/henrysbench.capnfatz.com/wp-content/uploads/2015/07/Capacitive-Touch-Sensor-Pin-Outs.png)
+
+A relatively easy sensor to set up. Simply connect the SIG prong to whatever pin you want to use as input on the Arduino, connect the VCC prong to 5 volts, and wire the GND prong to a ground.
+
+![](https://www.allaboutcircuits.com/uploads/articles/raspberry-pi-pushbutton-fritzing.png?v=1469412071421)
+
+You can set up this sensor exactly how its shown in the image. However, you may need to set a resistor from the power supply to between the push button prong and wire connected to the input ping.
+
+![](https://www.arduino.cc/en/uploads/Tutorial/PhotoCellA0.png)
+
+Set up the photoresistor as shown in this schematic. However, it is important to note that unlike the previous sensors, this one needs to use an Analog Input Pin instead of a Digital Input Pin.
