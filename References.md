@@ -28,3 +28,11 @@ https://www.instructables.com/id/How-to-use-a-photoresistor-or-photocell-Arduino
 [Arduino: Button](https://www.arduino.cc/en/tutorial/button)
 
 -webpage detailing how to set up a pushbutton
+
+## Schematics:
+
+[Touch Sensor Schematic](https://i2.wp.com/henrysbench.capnfatz.com/wp-content/uploads/2015/07/Capacitive-Touch-Sensor-Pin-Outs.png)
+
+[Push Button Schematic](https://www.allaboutcircuits.com/uploads/articles/raspberry-pi-pushbutton-fritzing.png?v=1469412071421)
+
+[Photoresistor Schematic](https://www.arduino.cc/en/uploads/Tutorial/PhotoCellA0.png)
